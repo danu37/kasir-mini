@@ -19,7 +19,7 @@ if (isset($_POST['username'])) {
             header("location:kasir.php");
         }
     } else {
-        echo "Login gagal";
+        echo "<script>alert('Login Gagal: Periksa username dan password Anda!');window.location='login.php';</script>";
     }
 }
 ?>
