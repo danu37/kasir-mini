@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="stylesheet" href="assets/css/penjualan.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 
 <body>
@@ -24,7 +25,7 @@
     </div>
     <div class="sidebar-divider"></div>
     <div class="sidebar-section">Menu Utama</div>
-    <a class="nav-item" href="index.php"><i class="ti ti-layout-dashboard"></i>Dashboard</a>
+    <a class="nav-item" href="admin.php"><i class="ti ti-layout-dashboard"></i>Dashboard</a>
     <a class="nav-item" href="kasir.php"><i class="ti ti-cash-register"></i>Kasir <span class="nav-badge">Live</span></a>
     <a class="nav-item" href="barang.php"><i class="ti ti-packages"></i>Barang</a>
     <a class="nav-item" href="transaksi.php"><i class="ti ti-receipt"></i>Transaksi</a>

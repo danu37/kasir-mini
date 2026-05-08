@@ -160,4 +160,69 @@ body {
     margin-bottom: 1rem;
 }
 .alert-error i { font-size: 16px; color: #ef4444; }
+
+@media (max-width: 640px) {
+    body {
+        padding: 14px;
+    }
+
+    .blob {
+        filter: blur(70px);
+    }
+
+    .blob-1 {
+        width: 240px;
+        height: 240px;
+        top: -90px;
+        left: -80px;
+    }
+
+    .blob-2 {
+        width: 220px;
+        height: 220px;
+        bottom: -80px;
+        right: -70px;
+    }
+
+    .blob-3 {
+        width: 160px;
+        height: 160px;
+        top: 52%;
+        right: -40px;
+    }
+
+    .container {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .card-top {
+        padding: 1.4rem 1.2rem 2rem;
+    }
+
+    .card-top h1 {
+        font-size: 1.2rem;
+    }
+
+    .card-top p {
+        font-size: 0.8rem;
+    }
+
+    .card-body {
+        padding: 1.2rem;
+    }
+
+    .row-extras {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .btn-login {
+        font-size: 0.9rem;
+    }
+
+    .badge-row {
+        flex-wrap: wrap;
+    }
+}
     

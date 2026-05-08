@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/admin.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 
 <body>
@@ -58,13 +59,15 @@
                     <div class="notif-dot"></div>
                 </div>
                 <div class="topbar-divider"></div>
+                <a href="profile.php"">
                 <div class="topbar-profile">
-                    <div class="topbar-avatar">AD</div>
+                    <div class="topbar-av-+atar">AD</div>
                     <div class="topbar-profile-info">
                         <span class="topbar-profile-name">Administrator</span>
                         <span class="topbar-profile-role">Super Admin</span>
                     </div>
                 </div>
+                </a>
             </div>
         </div>
 
@@ -102,6 +105,7 @@
                         <span class="card-title">Transaksi Terbaru</span>
                         <a class="card-action" href="tampil-transaksi.php">Lihat semua <i class="ti ti-arrow-right"></i></a>
                     </div>
+                    <div class="table-wrap">
                     <table>
                         <thead>
                             <tr>
@@ -150,6 +154,7 @@
                             </tr>
                         </tbody>
                     </table>
+                    </div>
                 </div>
 
                 <div class="card">

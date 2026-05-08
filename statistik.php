@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="stylesheet" href="assets/css/statistik.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 
 <body>
@@ -417,6 +418,7 @@
                 <span class="card-title">Performa Barang Bulan Ini</span>
                 <a class="card-action" href="tampil-barang.php">Lihat semua <i class="ti ti-arrow-right"></i></a>
             </div>
+            <div class="table-wrap">
             <table>
                 <thead>
                     <tr>
@@ -471,6 +473,7 @@
                     </tr>
                 </tbody>
             </table>
+            </div>
         </div>
 
     </div><!-- /content -->

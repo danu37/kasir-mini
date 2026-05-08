@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/barang.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 <body>
 
@@ -111,6 +112,7 @@
         <span class="card-title">Daftar Barang</span>
         <span class="total-badge" id="totalBadge">24 barang</span>
       </div>
+      <div class="table-wrap">
       <table id="tabelBarang">
         <thead>
           <tr>
@@ -128,6 +130,7 @@
           <!-- Diisi oleh JS -->
         </tbody>
       </table>
+      </div>
       <div class="pagination">
         <span class="page-info" id="pageInfo">Menampilkan 1–10 dari 24 barang</span>
         <div class="page-btns">

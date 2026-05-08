@@ -456,6 +456,7 @@ body {
 
 /* TABLE */
 table { width: 100%; border-collapse: collapse }
+.table-wrap { overflow-x: auto }
 
 th {
     font-size: 11px;

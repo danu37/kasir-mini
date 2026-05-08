@@ -1,6 +1,15 @@
 <?php
-$conn = mysqli_connect('localhost','root','','kasir_mini');
+/**
+ * File Koneksi Database Kasir Mini
+ * Include file konfigurasi yang sudah diperbarui
+ */
 
-if(!$conn){
-    die("koneksi gagal:". mysqli_connect_error());
+require_once __DIR__ . '/config.php';
+
+// Verifikasi koneksi
+if (!$conn) {
+    die(json_encode([
+        'status' => false,
+        'message' => 'Koneksi database gagal'
+    ]));
 }
